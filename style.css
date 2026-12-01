@@ -502,3 +502,18 @@ PROJECT HIGHLIGHTS
         height:260px;
     }
 }
+/* Featured Projects - Two Columns */
+
+#projects .cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+}
+
+/* Mobile Layout */
+
+@media (max-width: 768px) {
+    #projects .cards {
+        grid-template-columns: 1fr;
+    }
+}
